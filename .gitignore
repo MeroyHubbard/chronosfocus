@@ -1,0 +1,69 @@
+# Sensitive information
+.cursor/
+*.env
+*.env.local
+*.env.*.local
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+out/
+.next/
+dist/
+build/
+.vercel/
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+types/
+deployments/
+fhevmTemp/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Package manager locks (optional - uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+

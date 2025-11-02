@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 255 255 255;
+    --background-secondary: 249 250 251;
+    --foreground: 17 24 39;
+    --primary: 99 102 241;
+    --primary-foreground: 255 255 255;
+    --secondary: 16 185 129;
+    --secondary-foreground: 255 255 255;
+    --surface-card: 255 255 255;
+    --surface-tinted: 247 248 255;
+    --border-soft: 229 231 235;
+  }
+
+  .dark {
+    --background: 17 24 39;
+    --background-secondary: 17 24 39;
+    --foreground: 249 250 251;
+    --primary: 129 140 248;
+    --primary-foreground: 255 255 255;
+    --secondary: 52 211 153;
+    --secondary-foreground: 255 255 255;
+    --surface-card: 31 41 55;
+    --surface-tinted: 23 27 42;
+    --border-soft: 55 65 81;
+  }
+}
+
+@layer base {
+  body {
+    @apply text-foreground antialiased;
+    background-color: rgb(var(--background));
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(var(--primary) / 0.12), transparent 55%),
+      radial-gradient(circle at 80% 10%, rgba(var(--secondary) / 0.12), transparent 55%),
+      radial-gradient(circle at 50% 70%, rgba(var(--primary) / 0.08), transparent 60%);
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply text-foreground;
+  }
+}
+
+@layer components {
+  .link-underline {
+    @apply relative text-primary after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-200 hover:after:scale-x-100;
+  }
+}
+
