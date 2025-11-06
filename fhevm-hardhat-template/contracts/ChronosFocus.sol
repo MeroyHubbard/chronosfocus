@@ -7,6 +7,7 @@ import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 /// @title ChronosFocus - Privacy-First Time Management & Focus Tracking
 /// @author ChronosFocus Team
 /// @notice A fully homomorphic encryption-based time management and focus tracking platform
+/// @dev Uses FHEVM for encrypted on-chain data storage and computation
 contract ChronosFocus is ZamaEthereumConfig {
     // ============ Data Structures ============
     
