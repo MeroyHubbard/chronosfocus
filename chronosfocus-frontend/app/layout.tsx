@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+
+// Root layout for ChronosFocus application
 import "./globals.css";
 import { Providers } from "./providers";
 
