@@ -3,6 +3,8 @@
 import { forwardRef, type ButtonHTMLAttributes } from "react";
 import { clsx } from "clsx";
 
+// Reusable button component with multiple variants
+
 type ButtonVariant =
   | "primary"
   | "secondary"
