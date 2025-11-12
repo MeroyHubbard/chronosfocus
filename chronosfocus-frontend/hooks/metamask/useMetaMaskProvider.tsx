@@ -12,6 +12,8 @@ import {
 import { Eip1193Provider, ethers } from "ethers";
 import { useEip6963 } from "./useEip6963";
 
+// MetaMask provider hook with persistent connection support
+
 interface ProviderConnectInfo {
   readonly chainId: string;
 }
