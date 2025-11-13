@@ -1,6 +1,8 @@
 "use client";
 
 import { hexlify, type Eip1193Provider, JsonRpcProvider } from "ethers";
+
+// Core FHEVM integration layer for encrypted operations
 import type {
   FhevmEncryptedInputBuilder,
   FhevmEncryptedInputResult,
