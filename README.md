@@ -99,7 +99,7 @@ npm run build
 
 - **Blockchain**: Ethereum (Sepolia testnet)
 - **Smart Contracts**: Solidity 0.8.24
-- **FHE**: FHEVM v0.9
+- **FHE**: FHEVM v0.9 (latest stable)
 - **Frontend**: Next.js 15, React 19, TypeScript
 - **Styling**: Tailwind CSS
 - **Web3**: Ethers.js v6
